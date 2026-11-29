@@ -1,5 +1,245 @@
 [
   {
+    "id": "401873087",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "New Orleans Saints",
+    "home": "Cincinnati Bengals",
+    "kickoff": "Sun, 11/29, 12:00 PM CST",
+    "startsAt": "2026-11-29T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401873088",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "New York Giants",
+    "home": "Indianapolis Colts",
+    "kickoff": "Sun, 11/29, 12:00 PM CST",
+    "startsAt": "2026-11-29T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401873089",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "New York Jets",
+    "home": "Miami Dolphins",
+    "kickoff": "Sun, 11/29, 12:00 PM CST",
+    "startsAt": "2026-11-29T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401873084",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Atlanta Falcons",
+    "home": "Minnesota Vikings",
+    "kickoff": "Sun, 11/29, 12:00 PM CST",
+    "startsAt": "2026-11-29T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401873090",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Tennessee Titans",
+    "home": "Jacksonville Jaguars",
+    "kickoff": "Sun, 11/29, 12:00 PM CST",
+    "startsAt": "2026-11-29T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401873085",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Baltimore Ravens",
+    "home": "Houston Texans",
+    "kickoff": "Sun, 11/29, 12:00 PM CST",
+    "startsAt": "2026-11-29T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401873093",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "New England Patriots",
+    "home": "Los Angeles Chargers",
+    "kickoff": "Sun, 11/29, 3:05 PM CST",
+    "startsAt": "2026-11-29T21:05Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 3,
+      "odds": -118
+    },
+    "moneyline": {
+      "home": 150,
+      "away": -178
+    },
+    "total": {
+      "line": 36.5,
+      "overOdds": -104,
+      "underOdds": -116
+    }
+  },
+  {
+    "id": "401873092",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Washington Commanders",
+    "home": "Arizona Cardinals",
+    "kickoff": "Sun, 11/29, 3:25 PM CST",
+    "startsAt": "2026-11-29T21:25Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 6.5,
+      "odds": -109
+    },
+    "moneyline": {
+      "home": 254,
+      "away": -313
+    },
+    "total": {
+      "line": 42.5,
+      "overOdds": -105,
+      "underOdds": -114
+    }
+  },
+  {
+    "id": "401873091",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Seattle Seahawks",
+    "home": "San Francisco 49ers",
+    "kickoff": "Sun, 11/29, 3:25 PM CST",
+    "startsAt": "2026-11-29T21:25Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 1.5,
+      "odds": -108
+    },
+    "moneyline": {
+      "home": 102,
+      "away": -120
+    },
+    "total": {
+      "line": 40.5,
+      "overOdds": -108,
+      "underOdds": -111
+    }
+  },
+  {
+    "id": "401873086",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Las Vegas Raiders",
+    "home": "Cleveland Browns",
+    "kickoff": "Sun, 11/29, 7:20 PM CST",
+    "startsAt": "2026-11-30T01:20Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 6,
+      "odds": -109
+    },
+    "moneyline": {
+      "home": -255,
+      "away": 210
+    },
+    "total": {
+      "line": 37.5,
+      "overOdds": -113,
+      "underOdds": -106
+    }
+  },
+  {
     "id": "401873079",
     "sport": "NFL",
     "conf": "NFL",
@@ -120,246 +360,6 @@
     }
   },
   {
-    "id": "401873087",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "New Orleans Saints",
-    "home": "Cincinnati Bengals",
-    "kickoff": "Sun, 11/29, 12:00 PM CST",
-    "startsAt": "2026-11-29T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 9.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -539,
-      "away": 411
-    },
-    "total": {
-      "line": 48.5,
-      "overOdds": -109,
-      "underOdds": -110
-    }
-  },
-  {
-    "id": "401873088",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "New York Giants",
-    "home": "Indianapolis Colts",
-    "kickoff": "Sun, 11/29, 12:00 PM CST",
-    "startsAt": "2026-11-29T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 5.5,
-      "odds": -107
-    },
-    "moneyline": {
-      "home": 219,
-      "away": -264
-    },
-    "total": {
-      "line": 41.5,
-      "overOdds": -111,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401873089",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "New York Jets",
-    "home": "Miami Dolphins",
-    "kickoff": "Sun, 11/29, 12:00 PM CST",
-    "startsAt": "2026-11-29T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 5.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": 213,
-      "away": -259
-    },
-    "total": {
-      "line": 39.5,
-      "overOdds": -117,
-      "underOdds": -103
-    }
-  },
-  {
-    "id": "401873084",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Atlanta Falcons",
-    "home": "Minnesota Vikings",
-    "kickoff": "Sun, 11/29, 12:00 PM CST",
-    "startsAt": "2026-11-29T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 7,
-      "odds": -101
-    },
-    "moneyline": {
-      "home": -310,
-      "away": 252
-    },
-    "total": {
-      "line": 41.5,
-      "overOdds": -109,
-      "underOdds": -110
-    }
-  },
-  {
-    "id": "401873090",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Tennessee Titans",
-    "home": "Jacksonville Jaguars",
-    "kickoff": "Sun, 11/29, 12:00 PM CST",
-    "startsAt": "2026-11-29T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 14,
-      "odds": -107
-    },
-    "moneyline": {
-      "home": -960,
-      "away": 640
-    },
-    "total": {
-      "line": 48.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401873085",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Baltimore Ravens",
-    "home": "Houston Texans",
-    "kickoff": "Sun, 11/29, 12:00 PM CST",
-    "startsAt": "2026-11-29T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 6.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -323,
-      "away": 261
-    },
-    "total": {
-      "line": 47.5,
-      "overOdds": -106,
-      "underOdds": -113
-    }
-  },
-  {
-    "id": "401873093",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "New England Patriots",
-    "home": "Los Angeles Chargers",
-    "kickoff": "Sun, 11/29, 3:05 PM CST",
-    "startsAt": "2026-11-29T21:05Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 3,
-      "odds": -102
-    },
-    "moneyline": {
-      "home": 130,
-      "away": -153
-    },
-    "total": {
-      "line": 35.5,
-      "overOdds": -104,
-      "underOdds": -116
-    }
-  },
-  {
-    "id": "401873092",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Washington Commanders",
-    "home": "Arizona Cardinals",
-    "kickoff": "Sun, 11/29, 3:25 PM CST",
-    "startsAt": "2026-11-29T21:25Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 6.5,
-      "odds": -118
-    },
-    "moneyline": {
-      "home": 278,
-      "away": -346
-    },
-    "total": {
-      "line": 41.5,
-      "overOdds": -111,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401873091",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Seattle Seahawks",
-    "home": "San Francisco 49ers",
-    "kickoff": "Sun, 11/29, 3:25 PM CST",
-    "startsAt": "2026-11-29T21:25Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 1.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": 104,
-      "away": -122
-    },
-    "total": {
-      "line": 42.5,
-      "overOdds": -104,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401873086",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Las Vegas Raiders",
-    "home": "Cleveland Browns",
-    "kickoff": "Sun, 11/29, 7:20 PM CST",
-    "startsAt": "2026-11-30T01:20Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 4.5,
-      "odds": -105
-    },
-    "moneyline": {
-      "home": -236,
-      "away": 195
-    },
-    "total": {
-      "line": 38.5,
-      "overOdds": -114,
-      "underOdds": -106
-    }
-  },
-  {
     "id": "401873094",
     "sport": "NFL",
     "conf": "NFL",
@@ -371,1288 +371,16 @@
     "spread": {
       "favorite": "home",
       "line": 3,
-      "odds": -109
+      "odds": -112
     },
     "moneyline": {
-      "home": -161,
-      "away": 136
+      "home": -170,
+      "away": 143
     },
     "total": {
       "line": 43.5,
       "overOdds": -110,
       "underOdds": -109
-    }
-  },
-  {
-    "id": "401858314",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Notre Dame Fighting Irish",
-    "home": "Syracuse Orange",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401858311",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Boston College Eagles",
-    "home": "Miami Hurricanes",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401856761",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Louisville Cardinals",
-    "home": "Kentucky Wildcats",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401858540",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Michigan Wolverines",
-    "home": "Ohio State Buckeyes",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401858313",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "NC State Wolfpack",
-    "home": "North Carolina Tar Heels",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401861969",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "UConn Huskies",
-    "home": "Wyoming Cowboys",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401862842",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Navy Midshipmen",
-    "home": "Charlotte 49ers",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401866474",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Central Michigan Chippewas",
-    "home": "Ball State Cardinals",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401869954",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Louisiana Tech Bulldogs",
-    "home": "Georgia Southern Eagles",
-    "kickoff": "Sat, 11/28, 11:00 AM CST",
-    "startsAt": "2026-11-28T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401858537",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Illinois Fighting Illini",
-    "home": "Northwestern Wildcats",
-    "kickoff": "Sat, 11/28, 11:30 AM CST",
-    "startsAt": "2026-11-28T17:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401856758",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "LSU Tigers",
-    "home": "Arkansas Razorbacks",
-    "kickoff": "Sat, 11/28, 11:45 AM CST",
-    "startsAt": "2026-11-28T17:45Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401862837",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Florida Atlantic Owls",
-    "home": "East Carolina Pirates",
-    "kickoff": "Sat, 11/28, 12:00 PM CST",
-    "startsAt": "2026-11-28T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401870804",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Kennesaw State Owls",
-    "home": "Western Kentucky Hilltoppers",
-    "kickoff": "Sat, 11/28, 12:00 PM CST",
-    "startsAt": "2026-11-28T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401871102",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Marshall Thundering Herd",
-    "home": "UL Monroe Warhawks",
-    "kickoff": "Sat, 11/28, 12:00 PM CST",
-    "startsAt": "2026-11-28T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401871103",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Southern Miss Golden Eagles",
-    "home": "Old Dominion Monarchs",
-    "kickoff": "Sat, 11/28, 12:00 PM CST",
-    "startsAt": "2026-11-28T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401856875",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "UCF Knights",
-    "home": "Colorado Buffaloes",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401856878",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Kansas State Wildcats",
-    "home": "Iowa State Cyclones",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401862841",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Army Black Knights",
-    "home": "Rice Owls",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401869947",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Coastal Carolina Chanticleers",
-    "home": "James Madison Dukes",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401869959",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Louisiana Ragin' Cajuns",
-    "home": "Georgia State Panthers",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401871063",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Liberty Flames",
-    "home": "Missouri State Bears",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401871082",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Sam Houston Bearkats",
-    "home": "Florida International Panthers",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401871083",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "New Mexico State Aggies",
-    "home": "Middle Tennessee Blue Raiders",
-    "kickoff": "Sat, 11/28, 1:00 PM CST",
-    "startsAt": "2026-11-28T19:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401856764",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "South Carolina Gamecocks",
-    "home": "Clemson Tigers",
-    "kickoff": "Sat, 11/28, 2:10 PM CST",
-    "startsAt": "2026-11-28T20:10Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 7,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": 220,
-      "away": -270
-    },
-    "total": {
-      "line": 43.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401858317",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Virginia Cavaliers",
-    "home": "Virginia Tech Hokies",
-    "kickoff": "Sat, 11/28, 2:00 PM CST",
-    "startsAt": "2026-11-28T20:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 1.5,
-      "odds": -115
-    },
-    "moneyline": {
-      "home": -125,
-      "away": 105
-    },
-    "total": {
-      "line": 50.5,
-      "overOdds": -115,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401869939",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Troy Trojans",
-    "home": "Arkansas State Red Wolves",
-    "kickoff": "Sat, 11/28, 2:00 PM CST",
-    "startsAt": "2026-11-28T20:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -185,
-      "away": 154
-    },
-    "total": {
-      "line": 47.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401856760",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Georgia Tech Yellow Jackets",
-    "home": "Georgia Bulldogs",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 36.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -8000,
-      "away": 2200
-    },
-    "total": {
-      "line": 54.5,
-      "overOdds": -120,
-      "underOdds": 100
-    }
-  },
-  {
-    "id": "401858312",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Duke Blue Devils",
-    "home": "Wake Forest Demon Deacons",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 14.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": -675,
-      "away": 490
-    },
-    "total": {
-      "line": 55.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401858543",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "USC Trojans",
-    "home": "UCLA Bruins",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 4.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": 164,
-      "away": -198
-    },
-    "total": {
-      "line": 45.5,
-      "overOdds": -112,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401856876",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Cincinnati Bearcats",
-    "home": "BYU Cougars",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 17.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": -900,
-      "away": 600
-    },
-    "total": {
-      "line": 53.5,
-      "overOdds": -110,
-      "underOdds": -110
-    }
-  },
-  {
-    "id": "401858316",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "SMU Mustangs",
-    "home": "Stanford Cardinal",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 7,
-      "odds": -118
-    },
-    "moneyline": {
-      "home": 240,
-      "away": -298
-    },
-    "total": {
-      "line": 60.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401858539",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Penn State Nittany Lions",
-    "home": "Maryland Terrapins",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 9.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": 270,
-      "away": -340
-    },
-    "total": {
-      "line": 47.5,
-      "overOdds": -108,
-      "underOdds": -112
-    }
-  },
-  {
-    "id": "401862839",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Tulane Green Wave",
-    "home": "South Florida Bulls",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 7,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -278,
-      "away": 225
-    },
-    "total": {
-      "line": 44.5,
-      "overOdds": -112,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401864550",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "UTEP Miners",
-    "home": "Northern Illinois Huskies",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 5.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -218,
-      "away": 180
-    },
-    "total": {
-      "line": 51.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401866475",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Massachusetts Minutemen",
-    "home": "Bowling Green Falcons",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -170,
-      "away": 142
-    },
-    "total": {
-      "line": 41.5,
-      "overOdds": -102,
-      "underOdds": -118
-    }
-  },
-  {
-    "id": "401871062",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Jacksonville State Gamecocks",
-    "home": "Delaware Blue Hens",
-    "kickoff": "Sat, 11/28, 2:30 PM CST",
-    "startsAt": "2026-11-28T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -155,
-      "away": 130
-    },
-    "total": {
-      "line": 57.5,
-      "overOdds": -118,
-      "underOdds": -102
-    }
-  },
-  {
-    "id": "401862843",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "UAB Blazers",
-    "home": "North Texas Mean Green",
-    "kickoff": "Sat, 11/28, 3:00 PM CST",
-    "startsAt": "2026-11-28T21:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 2.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -135,
-      "away": 114
-    },
-    "total": {
-      "line": 44.5,
-      "overOdds": -112,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401856763",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Oklahoma Sooners",
-    "home": "Missouri Tigers",
-    "kickoff": "Sat, 11/28, 3:15 PM CST",
-    "startsAt": "2026-11-28T21:15Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 1.5,
-      "odds": 102
-    },
-    "moneyline": {
-      "home": -108,
-      "away": -112
-    },
-    "total": {
-      "line": 42.5,
-      "overOdds": -108,
-      "underOdds": -112
-    }
-  },
-  {
-    "id": "401858542",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Michigan State Spartans",
-    "home": "Rutgers Scarlet Knights",
-    "kickoff": "Sat, 11/28, 3:15 PM CST",
-    "startsAt": "2026-11-28T21:15Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 2.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": 110,
-      "away": -130
-    },
-    "total": {
-      "line": 45.5,
-      "overOdds": -110,
-      "underOdds": -110
-    }
-  },
-  {
-    "id": "401860926",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Boise State Broncos",
-    "home": "Colorado State Rams",
-    "kickoff": "Sat, 11/28, 5:00 PM CST",
-    "startsAt": "2026-11-28T23:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 21,
-      "odds": -115
-    },
-    "moneyline": {
-      "home": 1000,
-      "away": -1800
-    },
-    "total": {
-      "line": 76.5,
-      "overOdds": -115,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401856877",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Kansas Jayhawks",
-    "home": "Oklahoma State Cowboys",
-    "kickoff": "Sat, 11/28, 5:15 PM CST",
-    "startsAt": "2026-11-28T23:15Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 5.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -225,
-      "away": 185
-    },
-    "total": {
-      "line": 65.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401860929",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "San Diego State Aztecs",
-    "home": "Washington State Cougars",
-    "kickoff": "Sat, 11/28, 5:30 PM CST",
-    "startsAt": "2026-11-28T23:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3.5,
-      "odds": -105
-    },
-    "moneyline": {
-      "home": -162,
-      "away": 136
-    },
-    "total": {
-      "line": 46.5,
-      "overOdds": -118,
-      "underOdds": -102
-    }
-  },
-  {
-    "id": "401856765",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Tennessee Volunteers",
-    "home": "Vanderbilt Commodores",
-    "kickoff": "Sat, 11/28, 6:00 PM CST",
-    "startsAt": "2026-11-29T00:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 13.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": 410,
-      "away": -550
-    },
-    "total": {
-      "line": 42.5,
-      "overOdds": -115,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401858538",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Purdue Boilermakers",
-    "home": "Indiana Hoosiers",
-    "kickoff": "Sat, 11/28, 6:00 PM CST",
-    "startsAt": "2026-11-29T00:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 23.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -2400,
-      "away": 1200
-    },
-    "total": {
-      "line": 52.5,
-      "overOdds": -110,
-      "underOdds": -110
-    }
-  },
-  {
-    "id": "401856757",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Auburn Tigers",
-    "home": "Alabama Crimson Tide",
-    "kickoff": "Sat, 11/28, 6:30 PM CST",
-    "startsAt": "2026-11-29T00:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 14,
-      "odds": -115
-    },
-    "moneyline": {
-      "home": -625,
-      "away": 455
-    },
-    "total": {
-      "line": 51.5,
-      "overOdds": -112,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401858541",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Washington Huskies",
-    "home": "Oregon Ducks",
-    "kickoff": "Sat, 11/28, 6:30 PM CST",
-    "startsAt": "2026-11-29T00:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 13.5,
-      "odds": -118
-    },
-    "moneyline": {
-      "home": -600,
-      "away": 440
-    },
-    "total": {
-      "line": 51.5,
-      "overOdds": -112,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401858315",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Pittsburgh Panthers",
-    "home": "California Golden Bears",
-    "kickoff": "Sat, 11/28, 6:30 PM CST",
-    "startsAt": "2026-11-29T00:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 9.5,
-      "odds": -115
-    },
-    "moneyline": {
-      "home": 280,
-      "away": -355
-    },
-    "total": {
-      "line": 47.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401856873",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Arizona State Sun Devils",
-    "home": "Arizona Wildcats",
-    "kickoff": "Sat, 11/28, 8:00 PM CST",
-    "startsAt": "2026-11-29T02:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 9.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": -310,
-      "away": 250
-    },
-    "total": {
-      "line": 53.5,
-      "overOdds": -112,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401864548",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Nevada Wolf Pack",
-    "home": "UNLV Rebels",
-    "kickoff": "Sat, 11/28, 8:00 PM CST",
-    "startsAt": "2026-11-29T02:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 4.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -205,
-      "away": 170
-    },
-    "total": {
-      "line": 44.5,
-      "overOdds": -110,
-      "underOdds": -110
-    }
-  },
-  {
-    "id": "401856874",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Baylor Bears",
-    "home": "Houston Cougars",
-    "kickoff": "Sat, 11/28, 8:30 PM CST",
-    "startsAt": "2026-11-29T02:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3.5,
-      "odds": 100
-    },
-    "moneyline": {
-      "home": -162,
-      "away": 136
-    },
-    "total": {
-      "line": 56.5,
-      "overOdds": -112,
-      "underOdds": -108
-    }
-  },
-  {
-    "id": "401860928",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Texas State Bobcats",
-    "home": "Utah State Aggies",
-    "kickoff": "Sat, 11/28, 8:30 PM CST",
-    "startsAt": "2026-11-29T02:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 7.5,
-      "odds": 102
-    },
-    "moneyline": {
-      "home": 235,
-      "away": -290
-    },
-    "total": {
-      "line": 53.5,
-      "overOdds": -110,
-      "underOdds": -110
-    }
-  },
-  {
-    "id": "401860927",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Oregon State Beavers",
-    "home": "Fresno State Bulldogs",
-    "kickoff": "Sat, 11/28, 9:00 PM CST",
-    "startsAt": "2026-11-29T03:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 2.5,
-      "odds": -105
-    },
-    "moneyline": {
-      "home": -125,
-      "away": 105
-    },
-    "total": {
-      "line": 59.5,
-      "overOdds": -105,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401864547",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Sacramento State Hornets",
-    "home": "Hawai'i Rainbow Warriors",
-    "kickoff": "Sat, 11/28, 10:00 PM CST",
-    "startsAt": "2026-11-29T04:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 13.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -575,
-      "away": 425
-    },
-    "total": {
-      "line": 39.5,
-      "overOdds": -112,
-      "underOdds": -108
     }
   },
   {
@@ -2040,13 +768,13 @@
     }
   },
   {
-    "id": "401879227",
-    "sport": "EPL",
-    "conf": "EPL",
-    "away": "Coventry City",
-    "home": "Leeds United",
-    "kickoff": "Sat, 11/28, 9:00 AM CST",
-    "startsAt": "2026-11-28T15:00Z",
+    "id": "401856760",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Georgia Tech Yellow Jackets",
+    "home": "Georgia Bulldogs",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
     "completed": true,
     "spread": {
       "favorite": "home",
@@ -2064,83 +792,11 @@
     }
   },
   {
-    "id": "401879226",
-    "sport": "EPL",
-    "conf": "EPL",
-    "away": "Brentford",
-    "home": "Manchester United",
-    "kickoff": "Sat, 11/28, 9:00 AM CST",
-    "startsAt": "2026-11-28T15:00Z",
-    "completed": true,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401878752",
-    "sport": "EPL",
-    "conf": "EPL",
-    "away": "Aston Villa",
-    "home": "Ipswich Town",
-    "kickoff": "Sat, 11/28, 11:30 AM CST",
-    "startsAt": "2026-11-28T17:30Z",
-    "completed": true,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401875081",
-    "sport": "SERIEA",
-    "conf": "SERIEA",
-    "away": "Parma",
-    "home": "Frosinone",
-    "kickoff": "Sat, 11/28, 8:00 AM CST",
-    "startsAt": "2026-11-28T14:00Z",
-    "completed": true,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401874826",
-    "sport": "SERIEA",
-    "conf": "SERIEA",
-    "away": "Lazio",
-    "home": "Torino",
+    "id": "401858314",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Notre Dame Fighting Irish",
+    "home": "Syracuse Orange",
     "kickoff": "Sat, 11/28, 11:00 AM CST",
     "startsAt": "2026-11-28T17:00Z",
     "completed": true,
@@ -2160,38 +816,1477 @@
     }
   },
   {
-    "id": "401874977",
+    "id": "401856765",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Tennessee Volunteers",
+    "home": "Vanderbilt Commodores",
+    "kickoff": "Sat, 11/28, 6:00 PM CST",
+    "startsAt": "2026-11-29T00:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856757",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Auburn Tigers",
+    "home": "Alabama Crimson Tide",
+    "kickoff": "Sat, 11/28, 6:30 PM CST",
+    "startsAt": "2026-11-29T00:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858311",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Boston College Eagles",
+    "home": "Miami Hurricanes",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858312",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Duke Blue Devils",
+    "home": "Wake Forest Demon Deacons",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858543",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "USC Trojans",
+    "home": "UCLA Bruins",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856876",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Cincinnati Bearcats",
+    "home": "BYU Cougars",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858541",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Washington Huskies",
+    "home": "Oregon Ducks",
+    "kickoff": "Sat, 11/28, 6:30 PM CST",
+    "startsAt": "2026-11-29T00:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858538",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Purdue Boilermakers",
+    "home": "Indiana Hoosiers",
+    "kickoff": "Sat, 11/28, 6:00 PM CST",
+    "startsAt": "2026-11-29T00:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856873",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Arizona State Sun Devils",
+    "home": "Arizona Wildcats",
+    "kickoff": "Sat, 11/28, 8:00 PM CST",
+    "startsAt": "2026-11-29T02:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856763",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Oklahoma Sooners",
+    "home": "Missouri Tigers",
+    "kickoff": "Sat, 11/28, 3:15 PM CST",
+    "startsAt": "2026-11-28T21:15Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856874",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Baylor Bears",
+    "home": "Houston Cougars",
+    "kickoff": "Sat, 11/28, 8:30 PM CST",
+    "startsAt": "2026-11-29T02:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856761",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Louisville Cardinals",
+    "home": "Kentucky Wildcats",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858540",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Michigan Wolverines",
+    "home": "Ohio State Buckeyes",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858313",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "NC State Wolfpack",
+    "home": "North Carolina Tar Heels",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401861969",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "UConn Huskies",
+    "home": "Wyoming Cowboys",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401862842",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Navy Midshipmen",
+    "home": "Charlotte 49ers",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401866474",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Central Michigan Chippewas",
+    "home": "Ball State Cardinals",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401869954",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Louisiana Tech Bulldogs",
+    "home": "Georgia Southern Eagles",
+    "kickoff": "Sat, 11/28, 11:00 AM CST",
+    "startsAt": "2026-11-28T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858537",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Illinois Fighting Illini",
+    "home": "Northwestern Wildcats",
+    "kickoff": "Sat, 11/28, 11:30 AM CST",
+    "startsAt": "2026-11-28T17:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856758",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "LSU Tigers",
+    "home": "Arkansas Razorbacks",
+    "kickoff": "Sat, 11/28, 11:45 AM CST",
+    "startsAt": "2026-11-28T17:45Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401862837",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Florida Atlantic Owls",
+    "home": "East Carolina Pirates",
+    "kickoff": "Sat, 11/28, 12:00 PM CST",
+    "startsAt": "2026-11-28T18:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401870804",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Kennesaw State Owls",
+    "home": "Western Kentucky Hilltoppers",
+    "kickoff": "Sat, 11/28, 12:00 PM CST",
+    "startsAt": "2026-11-28T18:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401871102",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Marshall Thundering Herd",
+    "home": "UL Monroe Warhawks",
+    "kickoff": "Sat, 11/28, 12:00 PM CST",
+    "startsAt": "2026-11-28T18:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401871103",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Southern Miss Golden Eagles",
+    "home": "Old Dominion Monarchs",
+    "kickoff": "Sat, 11/28, 12:00 PM CST",
+    "startsAt": "2026-11-28T18:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856875",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "UCF Knights",
+    "home": "Colorado Buffaloes",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856878",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Kansas State Wildcats",
+    "home": "Iowa State Cyclones",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401862841",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Army Black Knights",
+    "home": "Rice Owls",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401869947",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Coastal Carolina Chanticleers",
+    "home": "James Madison Dukes",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401869959",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Louisiana Ragin' Cajuns",
+    "home": "Georgia State Panthers",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401871063",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Liberty Flames",
+    "home": "Missouri State Bears",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401871082",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Sam Houston Bearkats",
+    "home": "Florida International Panthers",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401871083",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "New Mexico State Aggies",
+    "home": "Middle Tennessee Blue Raiders",
+    "kickoff": "Sat, 11/28, 1:00 PM CST",
+    "startsAt": "2026-11-28T19:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858317",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Virginia Cavaliers",
+    "home": "Virginia Tech Hokies",
+    "kickoff": "Sat, 11/28, 2:00 PM CST",
+    "startsAt": "2026-11-28T20:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401869939",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Troy Trojans",
+    "home": "Arkansas State Red Wolves",
+    "kickoff": "Sat, 11/28, 2:00 PM CST",
+    "startsAt": "2026-11-28T20:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856764",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "South Carolina Gamecocks",
+    "home": "Clemson Tigers",
+    "kickoff": "Sat, 11/28, 2:10 PM CST",
+    "startsAt": "2026-11-28T20:10Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858316",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "SMU Mustangs",
+    "home": "Stanford Cardinal",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858539",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Penn State Nittany Lions",
+    "home": "Maryland Terrapins",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401862839",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Tulane Green Wave",
+    "home": "South Florida Bulls",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401864550",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "UTEP Miners",
+    "home": "Northern Illinois Huskies",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401866475",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Massachusetts Minutemen",
+    "home": "Bowling Green Falcons",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401871062",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Jacksonville State Gamecocks",
+    "home": "Delaware Blue Hens",
+    "kickoff": "Sat, 11/28, 2:30 PM CST",
+    "startsAt": "2026-11-28T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401862843",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "UAB Blazers",
+    "home": "North Texas Mean Green",
+    "kickoff": "Sat, 11/28, 3:00 PM CST",
+    "startsAt": "2026-11-28T21:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858542",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Michigan State Spartans",
+    "home": "Rutgers Scarlet Knights",
+    "kickoff": "Sat, 11/28, 3:15 PM CST",
+    "startsAt": "2026-11-28T21:15Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401860926",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Boise State Broncos",
+    "home": "Colorado State Rams",
+    "kickoff": "Sat, 11/28, 5:00 PM CST",
+    "startsAt": "2026-11-28T23:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401856877",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Kansas Jayhawks",
+    "home": "Oklahoma State Cowboys",
+    "kickoff": "Sat, 11/28, 5:15 PM CST",
+    "startsAt": "2026-11-28T23:15Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401860929",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "San Diego State Aztecs",
+    "home": "Washington State Cougars",
+    "kickoff": "Sat, 11/28, 5:30 PM CST",
+    "startsAt": "2026-11-28T23:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401858315",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Pittsburgh Panthers",
+    "home": "California Golden Bears",
+    "kickoff": "Sat, 11/28, 6:30 PM CST",
+    "startsAt": "2026-11-29T00:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401864548",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Nevada Wolf Pack",
+    "home": "UNLV Rebels",
+    "kickoff": "Sat, 11/28, 8:00 PM CST",
+    "startsAt": "2026-11-29T02:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401860928",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Texas State Bobcats",
+    "home": "Utah State Aggies",
+    "kickoff": "Sat, 11/28, 8:30 PM CST",
+    "startsAt": "2026-11-29T02:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401860927",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Oregon State Beavers",
+    "home": "Fresno State Bulldogs",
+    "kickoff": "Sat, 11/28, 9:00 PM CST",
+    "startsAt": "2026-11-29T03:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401864547",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Sacramento State Hornets",
+    "home": "Hawai'i Rainbow Warriors",
+    "kickoff": "Sat, 11/28, 10:00 PM CST",
+    "startsAt": "2026-11-29T04:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879229",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Liverpool",
+    "home": "Everton",
+    "kickoff": "Sun, 11/29, 6:00 AM CST",
+    "startsAt": "2026-11-29T12:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879231",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Newcastle United",
+    "home": "Brighton & Hove Albion",
+    "kickoff": "Sun, 11/29, 8:05 AM CST",
+    "startsAt": "2026-11-29T14:05Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879230",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Hull City",
+    "home": "Crystal Palace",
+    "kickoff": "Sun, 11/29, 8:05 AM CST",
+    "startsAt": "2026-11-29T14:05Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879228",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "AFC Bournemouth",
+    "home": "Fulham",
+    "kickoff": "Sun, 11/29, 8:05 AM CST",
+    "startsAt": "2026-11-29T14:05Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879224",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Tottenham Hotspur",
+    "home": "Sunderland",
+    "kickoff": "Sun, 11/29, 8:05 AM CST",
+    "startsAt": "2026-11-29T14:05Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401878753",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Manchester City",
+    "home": "Arsenal",
+    "kickoff": "Sun, 11/29, 10:30 AM CST",
+    "startsAt": "2026-11-29T16:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401875031",
     "sport": "SERIEA",
     "conf": "SERIEA",
-    "away": "Genoa",
-    "home": "Internazionale",
-    "kickoff": "Sat, 11/28, 1:45 PM CST",
-    "startsAt": "2026-11-28T19:45Z",
+    "away": "Fiorentina",
+    "home": "Udinese",
+    "kickoff": "Sun, 11/29, 5:30 AM CST",
+    "startsAt": "2026-11-29T11:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401874992",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Napoli",
+    "home": "Sassuolo",
+    "kickoff": "Sun, 11/29, 8:00 AM CST",
+    "startsAt": "2026-11-29T14:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401874769",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Monza",
+    "home": "AS Roma",
+    "kickoff": "Sun, 11/29, 11:00 AM CST",
+    "startsAt": "2026-11-29T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401874994",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Juventus",
+    "home": "Como",
+    "kickoff": "Sun, 11/29, 1:45 PM CST",
+    "startsAt": "2026-11-29T19:45Z",
     "completed": false,
     "spread": {
       "favorite": "home",
-      "line": 1.5,
-      "odds": -155
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": -450,
-      "away": 950,
-      "draw": 500
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 3.5,
-      "overOdds": 110,
-      "underOdds": -135
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
-    "id": "401884721",
+    "id": "401884724",
     "sport": "BUNDESLIGA",
     "conf": "BUNDESLIGA",
-    "away": "SV Elversberg",
-    "home": "FC Cologne",
-    "kickoff": "Sat, 11/28, 8:30 AM CST",
-    "startsAt": "2026-11-28T14:30Z",
+    "away": "RB Leipzig",
+    "home": "SC Freiburg",
+    "kickoff": "Sun, 11/29, 8:30 AM CST",
+    "startsAt": "2026-11-29T14:30Z",
     "completed": true,
     "spread": {
       "favorite": "home",
@@ -2209,13 +2304,13 @@
     }
   },
   {
-    "id": "401884722",
+    "id": "401884725",
     "sport": "BUNDESLIGA",
     "conf": "BUNDESLIGA",
-    "away": "Bayern Munich",
-    "home": "Hamburg SV",
-    "kickoff": "Sat, 11/28, 8:30 AM CST",
-    "startsAt": "2026-11-28T14:30Z",
+    "away": "FC Augsburg",
+    "home": "TSG Hoffenheim",
+    "kickoff": "Sun, 11/29, 10:30 AM CST",
+    "startsAt": "2026-11-29T16:30Z",
     "completed": true,
     "spread": {
       "favorite": "home",
@@ -2233,71 +2328,23 @@
     }
   },
   {
-    "id": "401884723",
+    "id": "401884727",
     "sport": "BUNDESLIGA",
     "conf": "BUNDESLIGA",
-    "away": "1. FC Union Berlin",
-    "home": "Mainz",
-    "kickoff": "Sat, 11/28, 8:30 AM CST",
-    "startsAt": "2026-11-28T14:30Z",
-    "completed": true,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401884719",
-    "sport": "BUNDESLIGA",
-    "conf": "BUNDESLIGA",
-    "away": "Schalke 04",
-    "home": "SC Paderborn 07",
-    "kickoff": "Sat, 11/28, 8:30 AM CST",
-    "startsAt": "2026-11-28T14:30Z",
-    "completed": true,
-    "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
-    },
-    "moneyline": {
-      "home": null,
-      "away": null
-    },
-    "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
-    }
-  },
-  {
-    "id": "401884726",
-    "sport": "BUNDESLIGA",
-    "conf": "BUNDESLIGA",
-    "away": "Eintracht Frankfurt",
-    "home": "VfB Stuttgart",
-    "kickoff": "Sat, 11/28, 11:30 AM CST",
-    "startsAt": "2026-11-28T17:30Z",
+    "away": "Bayer Leverkusen",
+    "home": "Borussia Dortmund",
+    "kickoff": "Sun, 11/29, 12:30 PM CST",
+    "startsAt": "2026-11-29T18:30Z",
     "completed": false,
     "spread": {
       "favorite": "home",
       "line": 0.5,
-      "odds": -140
+      "odds": 100
     },
     "moneyline": {
-      "home": -130,
-      "away": 275,
-      "draw": 310
+      "home": 105,
+      "away": 205,
+      "draw": 280
     },
     "total": {
       "line": 3.5,
