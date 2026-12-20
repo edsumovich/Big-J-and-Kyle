@@ -1,50 +1,290 @@
 [
   {
-    "id": "401873125",
+    "id": "401873133",
     "sport": "NFL",
     "conf": "NFL",
-    "away": "Seattle Seahawks",
-    "home": "Philadelphia Eagles",
-    "kickoff": "Sat, 12/19, 4:00 PM CST",
-    "startsAt": "2026-12-19T22:00Z",
+    "away": "Miami Dolphins",
+    "home": "Green Bay Packers",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
     "completed": false,
     "spread": {
-      "favorite": "away",
-      "line": 11.5,
-      "odds": -108
+      "favorite": "home",
+      "line": 13.5,
+      "odds": -112
     },
     "moneyline": {
-      "home": 543,
-      "away": -770
+      "home": -970,
+      "away": 640
+    },
+    "total": {
+      "line": 44.5,
+      "overOdds": -108,
+      "underOdds": -111
+    }
+  },
+  {
+    "id": "401873131",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Indianapolis Colts",
+    "home": "Tennessee Titans",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 1.5,
+      "odds": -110
+    },
+    "moneyline": {
+      "home": -125,
+      "away": 106
+    },
+    "total": {
+      "line": 46.5,
+      "overOdds": -109,
+      "underOdds": -110
+    }
+  },
+  {
+    "id": "401873130",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Cleveland Browns",
+    "home": "New York Giants",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 2.5,
+      "odds": -120
+    },
+    "moneyline": {
+      "home": -143,
+      "away": 121
+    },
+    "total": {
+      "line": 40.5,
+      "overOdds": -116,
+      "underOdds": -103
+    }
+  },
+  {
+    "id": "401873128",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Baltimore Ravens",
+    "home": "Pittsburgh Steelers",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 2.5,
+      "odds": -121
+    },
+    "moneyline": {
+      "home": -143,
+      "away": 121
     },
     "total": {
       "line": 39.5,
-      "overOdds": -106,
+      "overOdds": -110,
+      "underOdds": -109
+    }
+  },
+  {
+    "id": "401873134",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "New Orleans Saints",
+    "home": "Tampa Bay Buccaneers",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 6.5,
+      "odds": -115
+    },
+    "moneyline": {
+      "home": -332,
+      "away": 268
+    },
+    "total": {
+      "line": 43.5,
+      "overOdds": -102,
+      "underOdds": -117
+    }
+  },
+  {
+    "id": "401873127",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Atlanta Falcons",
+    "home": "Washington Commanders",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 5.5,
+      "odds": -115
+    },
+    "moneyline": {
+      "home": -287,
+      "away": 234
+    },
+    "total": {
+      "line": 43.5,
+      "overOdds": -105,
       "underOdds": -114
     }
   },
   {
-    "id": "401873126",
+    "id": "401873129",
     "sport": "NFL",
     "conf": "NFL",
-    "away": "Chicago Bears",
-    "home": "Buffalo Bills",
-    "kickoff": "Sat, 12/19, 7:20 PM CST",
-    "startsAt": "2026-12-20T01:20Z",
+    "away": "Cincinnati Bengals",
+    "home": "Carolina Panthers",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
     "completed": false,
     "spread": {
-      "favorite": "home",
+      "favorite": "away",
       "line": 3,
-      "odds": -116
+      "odds": -121
     },
     "moneyline": {
-      "home": -174,
-      "away": 146
+      "home": 145,
+      "away": -172
     },
     "total": {
       "line": 56.5,
-      "overOdds": -105,
-      "underOdds": -114
+      "overOdds": -106,
+      "underOdds": -113
+    }
+  },
+  {
+    "id": "401873132",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Jacksonville Jaguars",
+    "home": "Houston Texans",
+    "kickoff": "Sun, 12/20, 12:00 PM CST",
+    "startsAt": "2026-12-20T18:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 3.5,
+      "odds": -121
+    },
+    "moneyline": {
+      "home": -204,
+      "away": 170
+    },
+    "total": {
+      "line": 40.5,
+      "overOdds": -109,
+      "underOdds": -110
+    }
+  },
+  {
+    "id": "401873135",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "New York Jets",
+    "home": "Arizona Cardinals",
+    "kickoff": "Sun, 12/20, 3:05 PM CST",
+    "startsAt": "2026-12-20T21:05Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 4.5,
+      "odds": -107
+    },
+    "moneyline": {
+      "home": 183,
+      "away": -219
+    },
+    "total": {
+      "line": 42.5,
+      "overOdds": -118,
+      "underOdds": -101
+    }
+  },
+  {
+    "id": "401873137",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Denver Broncos",
+    "home": "Las Vegas Raiders",
+    "kickoff": "Sun, 12/20, 3:25 PM CST",
+    "startsAt": "2026-12-20T21:25Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 6.5,
+      "odds": -113
+    },
+    "moneyline": {
+      "home": 240,
+      "away": -294
+    },
+    "total": {
+      "line": 44.5,
+      "overOdds": -113,
+      "underOdds": -107
+    }
+  },
+  {
+    "id": "401873136",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Dallas Cowboys",
+    "home": "Los Angeles Rams",
+    "kickoff": "Sun, 12/20, 3:25 PM CST",
+    "startsAt": "2026-12-20T21:25Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 3.5,
+      "odds": -113
+    },
+    "moneyline": {
+      "home": -217,
+      "away": 180
+    },
+    "total": {
+      "line": 51.5,
+      "overOdds": -110,
+      "underOdds": -109
+    }
+  },
+  {
+    "id": "401873138",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Detroit Lions",
+    "home": "Minnesota Vikings",
+    "kickoff": "Sun, 12/20, 7:20 PM CST",
+    "startsAt": "2026-12-21T01:20Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 3.5,
+      "odds": -107
+    },
+    "moneyline": {
+      "home": -182,
+      "away": 153
+    },
+    "total": {
+      "line": 45.5,
+      "overOdds": -117,
+      "underOdds": -102
     }
   },
   {
@@ -72,291 +312,51 @@
     }
   },
   {
-    "id": "401873133",
+    "id": "401873125",
     "sport": "NFL",
     "conf": "NFL",
-    "away": "Miami Dolphins",
-    "home": "Green Bay Packers",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
+    "away": "Seattle Seahawks",
+    "home": "Philadelphia Eagles",
+    "kickoff": "Sat, 12/19, 4:00 PM CST",
+    "startsAt": "2026-12-19T22:00Z",
+    "completed": true,
     "spread": {
       "favorite": "home",
-      "line": 14,
-      "odds": -107
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": -890,
-      "away": 610
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 42.5,
-      "overOdds": -112,
-      "underOdds": -107
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
-    "id": "401873131",
+    "id": "401873126",
     "sport": "NFL",
     "conf": "NFL",
-    "away": "Indianapolis Colts",
-    "home": "Tennessee Titans",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 1.5,
-      "odds": -106
-    },
-    "moneyline": {
-      "home": 100,
-      "away": -118
-    },
-    "total": {
-      "line": 48.5,
-      "overOdds": -106,
-      "underOdds": -113
-    }
-  },
-  {
-    "id": "401873130",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Cleveland Browns",
-    "home": "New York Giants",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
+    "away": "Chicago Bears",
+    "home": "Buffalo Bills",
+    "kickoff": "Sat, 12/19, 7:20 PM CST",
+    "startsAt": "2026-12-20T01:20Z",
+    "completed": true,
     "spread": {
       "favorite": "home",
-      "line": 3,
-      "odds": -104
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": -151,
-      "away": 127
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 41.5,
-      "overOdds": -106,
-      "underOdds": -113
-    }
-  },
-  {
-    "id": "401873128",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Baltimore Ravens",
-    "home": "Pittsburgh Steelers",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 2.5,
-      "odds": -118
-    },
-    "moneyline": {
-      "home": -141,
-      "away": 119
-    },
-    "total": {
-      "line": 39.5,
-      "overOdds": -114,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401873134",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "New Orleans Saints",
-    "home": "Tampa Bay Buccaneers",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 6.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -301,
-      "away": 245
-    },
-    "total": {
-      "line": 42.5,
-      "overOdds": -114,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401873127",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Atlanta Falcons",
-    "home": "Washington Commanders",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 5.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": -256,
-      "away": 211
-    },
-    "total": {
-      "line": 41.5,
-      "overOdds": -107,
-      "underOdds": -112
-    }
-  },
-  {
-    "id": "401873129",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Cincinnati Bengals",
-    "home": "Carolina Panthers",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 3.5,
-      "odds": -103
-    },
-    "moneyline": {
-      "home": 156,
-      "away": -185
-    },
-    "total": {
-      "line": 55.5,
-      "overOdds": -117,
-      "underOdds": -103
-    }
-  },
-  {
-    "id": "401873132",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Jacksonville Jaguars",
-    "home": "Houston Texans",
-    "kickoff": "Sun, 12/20, 12:00 PM CST",
-    "startsAt": "2026-12-20T18:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3.5,
-      "odds": -121
-    },
-    "moneyline": {
-      "home": -206,
-      "away": 172
-    },
-    "total": {
-      "line": 39.5,
-      "overOdds": -118,
-      "underOdds": -102
-    }
-  },
-  {
-    "id": "401873135",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "New York Jets",
-    "home": "Arizona Cardinals",
-    "kickoff": "Sun, 12/20, 3:05 PM CST",
-    "startsAt": "2026-12-20T21:05Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 5.5,
-      "odds": -105
-    },
-    "moneyline": {
-      "home": 198,
-      "away": -239
-    },
-    "total": {
-      "line": 43.5,
-      "overOdds": -102,
-      "underOdds": -117
-    }
-  },
-  {
-    "id": "401873137",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Denver Broncos",
-    "home": "Las Vegas Raiders",
-    "kickoff": "Sun, 12/20, 3:25 PM CST",
-    "startsAt": "2026-12-20T21:25Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 7,
-      "odds": 100
-    },
-    "moneyline": {
-      "home": 249,
-      "away": -306
-    },
-    "total": {
-      "line": 45.5,
-      "overOdds": -106,
-      "underOdds": -113
-    }
-  },
-  {
-    "id": "401873136",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Dallas Cowboys",
-    "home": "Los Angeles Rams",
-    "kickoff": "Sun, 12/20, 3:25 PM CST",
-    "startsAt": "2026-12-20T21:25Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3.5,
-      "odds": -113
-    },
-    "moneyline": {
-      "home": -207,
-      "away": 173
-    },
-    "total": {
-      "line": 51.5,
-      "overOdds": -110,
-      "underOdds": -109
-    }
-  },
-  {
-    "id": "401873138",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Detroit Lions",
-    "home": "Minnesota Vikings",
-    "kickoff": "Sun, 12/20, 7:20 PM CST",
-    "startsAt": "2026-12-21T01:20Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 4.5,
-      "odds": 100
-    },
-    "moneyline": {
-      "home": -206,
-      "away": 172
-    },
-    "total": {
-      "line": 44.5,
-      "overOdds": -114,
-      "underOdds": -105
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
@@ -374,85 +374,13 @@
       "odds": -110
     },
     "moneyline": {
-      "home": -595,
-      "away": 443
-    },
-    "total": {
-      "line": 37.5,
-      "overOdds": -105,
-      "underOdds": -114
-    }
-  },
-  {
-    "id": "401874296",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Iowa Hawkeyes",
-    "home": "Tennessee Volunteers",
-    "kickoff": "Sat, 12/19, 11:00 AM CST",
-    "startsAt": "2026-12-19T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 3.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -185,
-      "away": 154
+      "home": -584,
+      "away": 437
     },
     "total": {
       "line": 36.5,
-      "overOdds": -120,
-      "underOdds": 100
-    }
-  },
-  {
-    "id": "401874297",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Boise State Broncos",
-    "home": "Texas Longhorns",
-    "kickoff": "Sat, 12/19, 2:30 PM CST",
-    "startsAt": "2026-12-19T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 17.5,
-      "odds": -112
-    },
-    "moneyline": {
-      "home": -950,
-      "away": 625
-    },
-    "total": {
-      "line": 51.5,
-      "overOdds": -108,
-      "underOdds": -112
-    }
-  },
-  {
-    "id": "401874298",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Texas Tech Red Raiders",
-    "home": "Miami Hurricanes",
-    "kickoff": "Sat, 12/19, 6:30 PM CST",
-    "startsAt": "2026-12-20T00:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 7.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -305,
-      "away": 245
-    },
-    "total": {
-      "line": 62.5,
-      "overOdds": -115,
-      "underOdds": -105
+      "overOdds": -119,
+      "underOdds": -101
     }
   },
   {
@@ -600,6 +528,78 @@
     }
   },
   {
+    "id": "401874297",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Boise State Broncos",
+    "home": "Texas Longhorns",
+    "kickoff": "Sat, 12/19, 2:30 PM CST",
+    "startsAt": "2026-12-19T20:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401874296",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Iowa Hawkeyes",
+    "home": "Tennessee Volunteers",
+    "kickoff": "Sat, 12/19, 11:00 AM CST",
+    "startsAt": "2026-12-19T17:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401874298",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Texas Tech Red Raiders",
+    "home": "Miami Hurricanes",
+    "kickoff": "Sat, 12/19, 6:30 PM CST",
+    "startsAt": "2026-12-20T00:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
     "id": "401874407",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
@@ -611,7 +611,7 @@
     "spread": {
       "favorite": "away",
       "line": 7,
-      "odds": -112
+      "odds": -115
     },
     "moneyline": {
       "home": 220,
@@ -662,8 +662,8 @@
       "odds": -102
     },
     "moneyline": {
-      "home": 124,
-      "away": -148
+      "home": 120,
+      "away": -142
     },
     "total": {
       "line": 55.5,
@@ -706,8 +706,8 @@
     "completed": false,
     "spread": {
       "favorite": "home",
-      "line": 9.5,
-      "odds": -108
+      "line": 8.5,
+      "odds": -112
     },
     "moneyline": {
       "home": -325,
@@ -754,17 +754,17 @@
     "completed": false,
     "spread": {
       "favorite": "home",
-      "line": 9.5,
+      "line": 10,
       "odds": -108
     },
     "moneyline": {
-      "home": -340,
-      "away": 270
+      "home": -355,
+      "away": 280
     },
     "total": {
       "line": 54.5,
-      "overOdds": -108,
-      "underOdds": -112
+      "overOdds": -112,
+      "underOdds": -108
     }
   },
   {
@@ -779,16 +779,16 @@
     "spread": {
       "favorite": "home",
       "line": 1.5,
-      "odds": -102
+      "odds": -112
     },
     "moneyline": {
-      "home": -118,
-      "away": -102
+      "home": -125,
+      "away": 105
     },
     "total": {
       "line": 64.5,
-      "overOdds": -115,
-      "underOdds": -105
+      "overOdds": -110,
+      "underOdds": -110
     }
   },
   {
@@ -803,16 +803,16 @@
     "spread": {
       "favorite": "away",
       "line": 3,
-      "odds": -115
+      "odds": -118
     },
     "moneyline": {
-      "home": 130,
-      "away": -155
+      "home": 136,
+      "away": -162
     },
     "total": {
-      "line": 43.5,
-      "overOdds": -118,
-      "underOdds": -102
+      "line": 44.5,
+      "overOdds": -102,
+      "underOdds": -118
     }
   },
   {
@@ -995,11 +995,11 @@
     "spread": {
       "favorite": "home",
       "line": 2.5,
-      "odds": -108
+      "odds": -102
     },
     "moneyline": {
-      "home": -135,
-      "away": 114
+      "home": -130,
+      "away": 110
     },
     "total": {
       "line": 49.5,
@@ -1046,8 +1046,8 @@
       "odds": -112
     },
     "moneyline": {
-      "home": -600,
-      "away": 440
+      "home": -650,
+      "away": 470
     },
     "total": {
       "line": 46.5,
@@ -1075,8 +1075,8 @@
     },
     "total": {
       "line": 51.5,
-      "overOdds": -105,
-      "underOdds": -115
+      "overOdds": -110,
+      "underOdds": -110
     }
   },
   {
@@ -1155,24 +1155,24 @@
     "id": "401874299",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "TBD",
+    "away": "Miami Hurricanes",
     "home": "Utah Utes",
     "kickoff": "Wed, 12/30, 6:30 PM CST",
     "startsAt": "2026-12-31T00:30Z",
     "completed": false,
     "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
+      "favorite": "away",
+      "line": 1.5,
+      "odds": -110
     },
     "moneyline": {
-      "home": null,
-      "away": null
+      "home": 100,
+      "away": -120
     },
     "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
+      "line": 59.5,
+      "overOdds": -110,
+      "underOdds": -110
     }
   },
   {
@@ -1262,8 +1262,8 @@
       "odds": -105
     },
     "moneyline": {
-      "home": -155,
-      "away": 130
+      "home": -148,
+      "away": 124
     },
     "total": {
       "line": 41.5,
@@ -1275,24 +1275,24 @@
     "id": "401874320",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "TBD",
+    "away": "Iowa Hawkeyes",
     "home": "Notre Dame Fighting Irish",
     "kickoff": "Fri, 1/1, 11:00 AM CST",
     "startsAt": "2027-01-01T17:00Z",
     "completed": false,
     "spread": {
       "favorite": "home",
-      "line": null,
-      "odds": null
+      "line": 10,
+      "odds": -110
     },
     "moneyline": {
-      "home": null,
-      "away": null
+      "home": -395,
+      "away": 310
     },
     "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
+      "line": 43.5,
+      "overOdds": -105,
+      "underOdds": -115
     }
   },
   {
@@ -1310,37 +1310,37 @@
       "odds": -105
     },
     "moneyline": {
-      "home": -950,
-      "away": 625
+      "home": -900,
+      "away": 600
     },
     "total": {
-      "line": 48.5,
-      "overOdds": -115,
-      "underOdds": -105
+      "line": 49.5,
+      "overOdds": -110,
+      "underOdds": -110
     }
   },
   {
     "id": "401874321",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "TBD",
+    "away": "Texas Longhorns",
     "home": "Wake Forest Demon Deacons",
     "kickoff": "Fri, 1/1, 7:00 PM CST",
     "startsAt": "2027-01-02T01:00Z",
     "completed": false,
     "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
+      "favorite": "away",
+      "line": 3.5,
+      "odds": -105
     },
     "moneyline": {
-      "home": null,
-      "away": null
+      "home": 145,
+      "away": -175
     },
     "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
+      "line": 51.5,
+      "overOdds": -110,
+      "underOdds": -110
     }
   },
   {
@@ -1512,13 +1512,13 @@
     }
   },
   {
-    "id": "401879203",
+    "id": "401878739",
     "sport": "EPL",
     "conf": "EPL",
-    "away": "Newcastle United",
-    "home": "Brentford",
-    "kickoff": "Sat, 12/19, 6:30 AM CST",
-    "startsAt": "2026-12-19T12:30Z",
+    "away": "Ipswich Town",
+    "home": "Brighton & Hove Albion",
+    "kickoff": "Sun, 12/20, 8:00 AM CST",
+    "startsAt": "2026-12-20T14:00Z",
     "completed": true,
     "spread": {
       "favorite": "home",
@@ -1536,113 +1536,13 @@
     }
   },
   {
-    "id": "401878740",
+    "id": "401879198",
     "sport": "EPL",
     "conf": "EPL",
-    "away": "Coventry City",
-    "home": "AFC Bournemouth",
-    "kickoff": "Sat, 12/19, 9:00 AM CST",
-    "startsAt": "2026-12-19T15:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 1.5,
-      "odds": 100
-    },
-    "moneyline": {
-      "home": -245,
-      "away": 650,
-      "draw": 390
-    },
-    "total": {
-      "line": 3.5,
-      "overOdds": 130,
-      "underOdds": -160
-    }
-  },
-  {
-    "id": "401879201",
-    "sport": "EPL",
-    "conf": "EPL",
-    "away": "Fulham",
-    "home": "Leeds United",
-    "kickoff": "Sat, 12/19, 9:00 AM CST",
-    "startsAt": "2026-12-19T15:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 0.5,
-      "odds": -120
-    },
-    "moneyline": {
-      "home": -110,
-      "away": 350,
-      "draw": 230
-    },
-    "total": {
-      "line": 2.5,
-      "overOdds": 135,
-      "underOdds": -170
-    }
-  },
-  {
-    "id": "401879199",
-    "sport": "EPL",
-    "conf": "EPL",
-    "away": "Hull City",
-    "home": "Manchester City",
-    "kickoff": "Sat, 12/19, 9:00 AM CST",
-    "startsAt": "2026-12-19T15:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 2.5,
-      "odds": 125
-    },
-    "moneyline": {
-      "home": -500,
-      "away": 1100,
-      "draw": 650
-    },
-    "total": {
-      "line": 3.5,
-      "overOdds": -110,
-      "underOdds": -115
-    }
-  },
-  {
-    "id": "401879200",
-    "sport": "EPL",
-    "conf": "EPL",
-    "away": "Tottenham Hotspur",
-    "home": "Liverpool",
-    "kickoff": "Sat, 12/19, 11:30 AM CST",
-    "startsAt": "2026-12-19T17:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 0.5,
-      "odds": -120
-    },
-    "moneyline": {
-      "home": -110,
-      "away": 285,
-      "draw": 285
-    },
-    "total": {
-      "line": 3.5,
-      "overOdds": 115,
-      "underOdds": -145
-    }
-  },
-  {
-    "id": "401874973",
-    "sport": "SERIEA",
-    "conf": "SERIEA",
-    "away": "Parma",
-    "home": "Sassuolo",
-    "kickoff": "Sat, 12/19, 8:00 AM CST",
-    "startsAt": "2026-12-19T14:00Z",
+    "away": "Everton",
+    "home": "Nottingham Forest",
+    "kickoff": "Sun, 12/20, 8:00 AM CST",
+    "startsAt": "2026-12-20T14:00Z",
     "completed": true,
     "spread": {
       "favorite": "home",
@@ -1660,178 +1560,248 @@
     }
   },
   {
-    "id": "401875044",
-    "sport": "SERIEA",
-    "conf": "SERIEA",
-    "away": "Como",
-    "home": "AC Milan",
-    "kickoff": "Sat, 12/19, 11:00 AM CST",
-    "startsAt": "2026-12-19T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 0.5,
-      "odds": 145
-    },
-    "moneyline": {
-      "home": 155,
-      "away": 155,
-      "draw": 235
-    },
-    "total": {
-      "line": 2.5,
-      "overOdds": -145,
-      "underOdds": 115
-    }
-  },
-  {
-    "id": "401874813",
-    "sport": "SERIEA",
-    "conf": "SERIEA",
-    "away": "Juventus",
-    "home": "AS Roma",
-    "kickoff": "Sat, 12/19, 1:45 PM CST",
-    "startsAt": "2026-12-19T19:45Z",
-    "completed": false,
+    "id": "401878738",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Crystal Palace",
+    "home": "Sunderland",
+    "kickoff": "Sun, 12/20, 8:00 AM CST",
+    "startsAt": "2026-12-20T14:00Z",
+    "completed": true,
     "spread": {
       "favorite": "home",
-      "line": 0.5,
-      "odds": 100
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": 105,
-      "away": 240,
-      "draw": 235
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 2.5,
-      "overOdds": -155,
-      "underOdds": 120
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
-    "id": "401884698",
-    "sport": "BUNDESLIGA",
-    "conf": "BUNDESLIGA",
-    "away": "Eintracht Frankfurt",
-    "home": "Bayer Leverkusen",
-    "kickoff": "Sat, 12/19, 8:30 AM CST",
-    "startsAt": "2026-12-19T14:30Z",
+    "id": "401879204",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Manchester United",
+    "home": "Arsenal",
+    "kickoff": "Sun, 12/20, 10:30 AM CST",
+    "startsAt": "2026-12-20T16:30Z",
     "completed": false,
     "spread": {
       "favorite": "home",
       "line": 1.5,
-      "odds": -115
+      "odds": -105
     },
     "moneyline": {
       "home": -250,
-      "away": 475,
+      "away": 600,
       "draw": 425
     },
     "total": {
-      "line": 4.5,
-      "overOdds": 115,
-      "underOdds": -145
-    }
-  },
-  {
-    "id": "401884696",
-    "sport": "BUNDESLIGA",
-    "conf": "BUNDESLIGA",
-    "away": "SC Paderborn 07",
-    "home": "FC Augsburg",
-    "kickoff": "Sat, 12/19, 8:30 AM CST",
-    "startsAt": "2026-12-19T14:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 1.5,
-      "odds": 115
-    },
-    "moneyline": {
-      "home": -205,
-      "away": 425,
-      "draw": 360
-    },
-    "total": {
       "line": 3.5,
-      "overOdds": 100,
+      "overOdds": 105,
       "underOdds": -130
     }
   },
   {
-    "id": "401884695",
-    "sport": "BUNDESLIGA",
-    "conf": "BUNDESLIGA",
-    "away": "FC Cologne",
-    "home": "Mainz",
-    "kickoff": "Sat, 12/19, 8:30 AM CST",
-    "startsAt": "2026-12-19T14:30Z",
+    "id": "401874836",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Bologna",
+    "home": "Fiorentina",
+    "kickoff": "Sun, 12/20, 5:30 AM CST",
+    "startsAt": "2026-12-20T11:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401874785",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Cagliari",
+    "home": "Torino",
+    "kickoff": "Sun, 12/20, 8:00 AM CST",
+    "startsAt": "2026-12-20T14:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401875118",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Monza",
+    "home": "Venezia",
+    "kickoff": "Sun, 12/20, 8:00 AM CST",
+    "startsAt": "2026-12-20T14:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401875045",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Udinese",
+    "home": "Genoa",
+    "kickoff": "Sun, 12/20, 11:00 AM CST",
+    "startsAt": "2026-12-20T17:00Z",
     "completed": false,
     "spread": {
       "favorite": "home",
       "line": 0.5,
-      "odds": 110
+      "odds": 115
     },
     "moneyline": {
       "home": 120,
-      "away": 195,
-      "draw": 255
+      "away": 255,
+      "draw": 190
     },
     "total": {
-      "line": 3.5,
-      "overOdds": 130,
-      "underOdds": -165
+      "line": 2.5,
+      "overOdds": 150,
+      "underOdds": -190
     }
   },
   {
-    "id": "401884692",
-    "sport": "BUNDESLIGA",
-    "conf": "BUNDESLIGA",
-    "away": "Hamburg SV",
-    "home": "SV Elversberg",
-    "kickoff": "Sat, 12/19, 8:30 AM CST",
-    "startsAt": "2026-12-19T14:30Z",
+    "id": "401874777",
+    "sport": "SERIEA",
+    "conf": "SERIEA",
+    "away": "Napoli",
+    "home": "Atalanta",
+    "kickoff": "Sun, 12/20, 1:45 PM CST",
+    "startsAt": "2026-12-20T19:45Z",
     "completed": false,
     "spread": {
       "favorite": "home",
       "line": 0.5,
-      "odds": -165
+      "odds": 130
     },
     "moneyline": {
-      "home": -155,
-      "away": 350,
-      "draw": 300
+      "home": 135,
+      "away": 160,
+      "draw": 265
     },
     "total": {
       "line": 3.5,
-      "overOdds": 130,
-      "underOdds": -165
+      "overOdds": -105,
+      "underOdds": -120
     }
   },
   {
-    "id": "401884699",
+    "id": "401884697",
     "sport": "BUNDESLIGA",
     "conf": "BUNDESLIGA",
-    "away": "Borussia Dortmund",
-    "home": "RB Leipzig",
-    "kickoff": "Sat, 12/19, 11:30 AM CST",
-    "startsAt": "2026-12-19T17:30Z",
+    "away": "VfB Stuttgart",
+    "home": "SC Freiburg",
+    "kickoff": "Sun, 12/20, 8:30 AM CST",
+    "startsAt": "2026-12-20T14:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401884694",
+    "sport": "BUNDESLIGA",
+    "conf": "BUNDESLIGA",
+    "away": "TSG Hoffenheim",
+    "home": "1. FC Union Berlin",
+    "kickoff": "Sun, 12/20, 10:30 AM CST",
+    "startsAt": "2026-12-20T16:30Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 0.5,
+      "odds": -160
+    },
+    "moneyline": {
+      "home": 320,
+      "away": -155,
+      "draw": 320
+    },
+    "total": {
+      "line": 3.5,
+      "overOdds": -105,
+      "underOdds": -120
+    }
+  },
+  {
+    "id": "401884693",
+    "sport": "BUNDESLIGA",
+    "conf": "BUNDESLIGA",
+    "away": "Borussia Mönchengladbach",
+    "home": "Schalke 04",
+    "kickoff": "Sun, 12/20, 12:30 PM CST",
+    "startsAt": "2026-12-20T18:30Z",
     "completed": false,
     "spread": {
       "favorite": "home",
       "line": 0.5,
-      "odds": -125
+      "odds": 130
     },
     "moneyline": {
-      "home": -120,
-      "away": 240,
-      "draw": 310
+      "home": 135,
+      "away": 175,
+      "draw": 250
     },
     "total": {
-      "line": 3.5,
-      "overOdds": -155,
-      "underOdds": 120
+      "line": 2.5,
+      "overOdds": -160,
+      "underOdds": 125
     }
   }
 ]
