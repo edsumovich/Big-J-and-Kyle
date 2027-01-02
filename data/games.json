@@ -1,5 +1,53 @@
 [
   {
+    "id": "401873160",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Washington Commanders",
+    "home": "Jacksonville Jaguars",
+    "kickoff": "Sat, 1/2, 3:30 PM CST",
+    "startsAt": "2027-01-02T21:30Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 6.5,
+      "odds": -110
+    },
+    "moneyline": {
+      "home": -302,
+      "away": 246
+    },
+    "total": {
+      "line": 42.5,
+      "overOdds": -119,
+      "underOdds": -101
+    }
+  },
+  {
+    "id": "401873158",
+    "sport": "NFL",
+    "conf": "NFL",
+    "away": "Kansas City Chiefs",
+    "home": "Los Angeles Chargers",
+    "kickoff": "Sat, 1/2, 7:00 PM CST",
+    "startsAt": "2027-01-03T01:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 7,
+      "odds": -113
+    },
+    "moneyline": {
+      "home": 304,
+      "away": -383
+    },
+    "total": {
+      "line": 43.5,
+      "overOdds": -122,
+      "underOdds": 102
+    }
+  },
+  {
     "id": "401873156",
     "sport": "NFL",
     "conf": "NFL",
@@ -24,54 +72,6 @@
     }
   },
   {
-    "id": "401873160",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Washington Commanders",
-    "home": "Jacksonville Jaguars",
-    "kickoff": "Sat, 1/2, 3:30 PM CST",
-    "startsAt": "2027-01-02T21:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "home",
-      "line": 6.5,
-      "odds": -110
-    },
-    "moneyline": {
-      "home": -313,
-      "away": 254
-    },
-    "total": {
-      "line": 43.5,
-      "overOdds": -107,
-      "underOdds": -112
-    }
-  },
-  {
-    "id": "401873158",
-    "sport": "NFL",
-    "conf": "NFL",
-    "away": "Kansas City Chiefs",
-    "home": "Los Angeles Chargers",
-    "kickoff": "Sat, 1/2, 7:00 PM CST",
-    "startsAt": "2027-01-03T01:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 7.5,
-      "odds": -103
-    },
-    "moneyline": {
-      "home": 316,
-      "away": -399
-    },
-    "total": {
-      "line": 44.5,
-      "overOdds": -102,
-      "underOdds": -118
-    }
-  },
-  {
     "id": "401873164",
     "sport": "NFL",
     "conf": "NFL",
@@ -86,8 +86,8 @@
       "odds": -104
     },
     "moneyline": {
-      "home": 113,
-      "away": -133
+      "home": 111,
+      "away": -131
     },
     "total": {
       "line": 45.5,
@@ -110,13 +110,13 @@
       "odds": -109
     },
     "moneyline": {
-      "home": -304,
-      "away": 247
+      "home": -297,
+      "away": 242
     },
     "total": {
       "line": 41.5,
-      "overOdds": -110,
-      "underOdds": -109
+      "overOdds": -114,
+      "underOdds": -105
     }
   },
   {
@@ -158,7 +158,7 @@
       "odds": -118
     },
     "moneyline": {
-      "home": 124,
+      "home": 125,
       "away": -147
     },
     "total": {
@@ -178,17 +178,17 @@
     "completed": false,
     "spread": {
       "favorite": "away",
-      "line": 16.5,
-      "odds": -105
+      "line": 15.5,
+      "odds": -113
     },
     "moneyline": {
-      "home": 960,
-      "away": -1760
+      "home": 910,
+      "away": -1600
     },
     "total": {
       "line": 44.5,
-      "overOdds": -105,
-      "underOdds": -114
+      "overOdds": -110,
+      "underOdds": -109
     }
   },
   {
@@ -203,16 +203,16 @@
     "spread": {
       "favorite": "away",
       "line": 3.5,
-      "odds": -115
+      "odds": -112
     },
     "moneyline": {
-      "home": 162,
-      "away": -194
+      "home": 164,
+      "away": -196
     },
     "total": {
       "line": 38.5,
-      "overOdds": -106,
-      "underOdds": -113
+      "overOdds": -104,
+      "underOdds": -115
     }
   },
   {
@@ -230,8 +230,8 @@
       "odds": -117
     },
     "moneyline": {
-      "home": 159,
-      "away": -190
+      "home": 157,
+      "away": -188
     },
     "total": {
       "line": 40.5,
@@ -251,11 +251,11 @@
     "spread": {
       "favorite": "away",
       "line": 3.5,
-      "odds": -111
+      "odds": -116
     },
     "moneyline": {
-      "home": 167,
-      "away": -199
+      "home": 166,
+      "away": -198
     },
     "total": {
       "line": 45.5,
@@ -278,13 +278,13 @@
       "odds": -114
     },
     "moneyline": {
-      "home": 194,
-      "away": -234
+      "home": 196,
+      "away": -236
     },
     "total": {
-      "line": 46.5,
-      "overOdds": -115,
-      "underOdds": -105
+      "line": 45.5,
+      "overOdds": -113,
+      "underOdds": -106
     }
   },
   {
@@ -299,16 +299,16 @@
     "spread": {
       "favorite": "home",
       "line": 6,
-      "odds": -106
+      "odds": -103
     },
     "moneyline": {
-      "home": -233,
-      "away": 194
+      "home": -243,
+      "away": 201
     },
     "total": {
-      "line": 49.5,
-      "overOdds": -104,
-      "underOdds": -115
+      "line": 48.5,
+      "overOdds": -114,
+      "underOdds": -105
     }
   },
   {
@@ -323,16 +323,16 @@
     "spread": {
       "favorite": "home",
       "line": 15.5,
-      "odds": -112
+      "odds": -115
     },
     "moneyline": {
-      "home": -1340,
-      "away": 810
+      "home": -1500,
+      "away": 870
     },
     "total": {
-      "line": 38.5,
+      "line": 37.5,
       "overOdds": -114,
-      "underOdds": -106
+      "underOdds": -105
     }
   },
   {
@@ -347,7 +347,7 @@
     "spread": {
       "favorite": "away",
       "line": 2.5,
-      "odds": -117
+      "odds": -115
     },
     "moneyline": {
       "home": 125,
@@ -355,8 +355,8 @@
     },
     "total": {
       "line": 38.5,
-      "overOdds": -119,
-      "underOdds": -101
+      "overOdds": -115,
+      "underOdds": -104
     }
   },
   {
@@ -374,8 +374,8 @@
       "odds": -107
     },
     "moneyline": {
-      "home": -180,
-      "away": 151
+      "home": -175,
+      "away": 147
     },
     "total": {
       "line": 41.5,
@@ -384,13 +384,13 @@
     }
   },
   {
-    "id": "401874320",
+    "id": "401874432",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "Iowa Hawkeyes",
-    "home": "Notre Dame Fighting Irish",
-    "kickoff": "Fri, 1/1, 11:00 AM CST",
-    "startsAt": "2027-01-01T17:00Z",
+    "away": "Oklahoma Sooners",
+    "home": "Wisconsin Badgers",
+    "kickoff": "Sat, 1/2, 11:00 AM CST",
+    "startsAt": "2027-01-02T17:00Z",
     "completed": false,
     "spread": {
       "favorite": "home",
@@ -408,27 +408,99 @@
     }
   },
   {
-    "id": "401874342",
+    "id": "401874321",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "BYU Cougars",
-    "home": "Georgia Bulldogs",
-    "kickoff": "Fri, 1/1, 3:00 PM CST",
-    "startsAt": "2027-01-01T21:00Z",
+    "away": "Texas Longhorns",
+    "home": "Wake Forest Demon Deacons",
+    "kickoff": "Sat, 1/2, 3:00 PM CST",
+    "startsAt": "2027-01-02T21:00Z",
     "completed": false,
     "spread": {
-      "favorite": "home",
-      "line": 17.5,
-      "odds": -112
+      "favorite": "away",
+      "line": 3.5,
+      "odds": -102
     },
     "moneyline": {
-      "home": -1000,
-      "away": 650
+      "home": 154,
+      "away": -185
     },
     "total": {
       "line": 49.5,
+      "overOdds": -112,
+      "underOdds": -108
+    }
+  },
+  {
+    "id": "401874433",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Memphis Tigers",
+    "home": "Louisiana Tech Bulldogs",
+    "kickoff": "Sat, 1/2, 3:00 PM CST",
+    "startsAt": "2027-01-02T21:00Z",
+    "completed": false,
+    "spread": {
+      "favorite": "away",
+      "line": 16.5,
+      "odds": -112
+    },
+    "moneyline": {
+      "home": 500,
+      "away": -700
+    },
+    "total": {
+      "line": 52.5,
+      "overOdds": -112,
+      "underOdds": -108
+    }
+  },
+  {
+    "id": "401923399",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Ohio Bobcats",
+    "home": "North Dakota State Bison",
+    "kickoff": "Sat, 1/2, 3:30 PM CST",
+    "startsAt": "2027-01-02T21:30Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 7,
+      "odds": -118
+    },
+    "moneyline": {
+      "home": -340,
+      "away": 270
+    },
+    "total": {
+      "line": 43.5,
       "overOdds": -108,
       "underOdds": -112
+    }
+  },
+  {
+    "id": "401874395",
+    "sport": "NCAAFB",
+    "conf": "NCAAFB",
+    "away": "Iowa State Cyclones",
+    "home": "LSU Tigers",
+    "kickoff": "Sat, 1/2, 6:50 PM CST",
+    "startsAt": "2027-01-03T00:50Z",
+    "completed": false,
+    "spread": {
+      "favorite": "home",
+      "line": 6.5,
+      "odds": -112
+    },
+    "moneyline": {
+      "home": -250,
+      "away": 205
+    },
+    "total": {
+      "line": 53.5,
+      "overOdds": -112,
+      "underOdds": -108
     }
   },
   {
@@ -1320,123 +1392,51 @@
     }
   },
   {
-    "id": "401874432",
+    "id": "401874342",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "Oklahoma Sooners",
-    "home": "Wisconsin Badgers",
-    "kickoff": "Sat, 1/2, 11:00 AM CST",
-    "startsAt": "2027-01-02T17:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 1.5,
-      "odds": -115
-    },
-    "moneyline": {
-      "home": 110,
-      "away": -130
-    },
-    "total": {
-      "line": 37.5,
-      "overOdds": -115,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401874433",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Memphis Tigers",
-    "home": "Louisiana Tech Bulldogs",
-    "kickoff": "Sat, 1/2, 2:30 PM CST",
-    "startsAt": "2027-01-02T20:30Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 11.5,
-      "odds": -108
-    },
-    "moneyline": {
-      "home": 340,
-      "away": -440
-    },
-    "total": {
-      "line": 54.5,
-      "overOdds": -115,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401874321",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Texas Longhorns",
-    "home": "Wake Forest Demon Deacons",
-    "kickoff": "Sat, 1/2, 3:00 PM CST",
-    "startsAt": "2027-01-02T21:00Z",
-    "completed": false,
-    "spread": {
-      "favorite": "away",
-      "line": 3.5,
-      "odds": -102
-    },
-    "moneyline": {
-      "home": 142,
-      "away": -170
-    },
-    "total": {
-      "line": 49.5,
-      "overOdds": -115,
-      "underOdds": -105
-    }
-  },
-  {
-    "id": "401923399",
-    "sport": "NCAAFB",
-    "conf": "NCAAFB",
-    "away": "Ohio Bobcats",
-    "home": "North Dakota State Bison",
-    "kickoff": "Sat, 1/2, 3:30 PM CST",
-    "startsAt": "2027-01-02T21:30Z",
-    "completed": false,
+    "away": "BYU Cougars",
+    "home": "Georgia Bulldogs",
+    "kickoff": "Fri, 1/1, 3:00 PM CST",
+    "startsAt": "2027-01-01T21:00Z",
+    "completed": true,
     "spread": {
       "favorite": "home",
-      "line": 10,
-      "odds": -110
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": -395,
-      "away": 310
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 44.5,
-      "overOdds": -102,
-      "underOdds": -118
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
-    "id": "401874395",
+    "id": "401874320",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "Iowa State Cyclones",
-    "home": "LSU Tigers",
-    "kickoff": "Sat, 1/2, 6:30 PM CST",
-    "startsAt": "2027-01-03T00:30Z",
-    "completed": false,
+    "away": "Iowa Hawkeyes",
+    "home": "Notre Dame Fighting Irish",
+    "kickoff": "Fri, 1/1, 11:00 AM CST",
+    "startsAt": "2027-01-01T17:00Z",
+    "completed": true,
     "spread": {
       "favorite": "home",
-      "line": 7,
-      "odds": -105
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": -278,
-      "away": 225
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 52.5,
-      "overOdds": -115,
-      "underOdds": -105
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
@@ -1444,7 +1444,7 @@
     "sport": "NCAAFB",
     "conf": "NCAAFB",
     "away": "TBD",
-    "home": "TBD",
+    "home": "Georgia Bulldogs",
     "kickoff": "Thu, 1/14, 6:30 PM CST",
     "startsAt": "2027-01-15T00:30Z",
     "completed": false,
@@ -1467,24 +1467,24 @@
     "id": "401874301",
     "sport": "NCAAFB",
     "conf": "NCAAFB",
-    "away": "TBD",
+    "away": "Notre Dame Fighting Irish",
     "home": "Utah Utes",
     "kickoff": "Fri, 1/15, 6:30 PM CST",
     "startsAt": "2027-01-16T00:30Z",
     "completed": false,
     "spread": {
-      "favorite": "home",
-      "line": null,
-      "odds": null
+      "favorite": "away",
+      "line": 5.5,
+      "odds": -110
     },
     "moneyline": {
-      "home": null,
-      "away": null
+      "home": 170,
+      "away": -205
     },
     "total": {
-      "line": null,
-      "overOdds": null,
-      "underOdds": null
+      "line": 56.5,
+      "overOdds": -115,
+      "underOdds": -105
     }
   },
   {
@@ -1512,28 +1512,172 @@
     }
   },
   {
-    "id": "401879182",
+    "id": "401878728",
     "sport": "EPL",
     "conf": "EPL",
-    "away": "Everton",
-    "home": "Leeds United",
-    "kickoff": "Fri, 1/1, 2:00 PM CST",
-    "startsAt": "2027-01-01T20:00Z",
+    "away": "Manchester United",
+    "home": "Brighton & Hove Albion",
+    "kickoff": "Sat, 1/2, 6:30 AM CST",
+    "startsAt": "2027-01-02T12:30Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879185",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Ipswich Town",
+    "home": "Arsenal",
+    "kickoff": "Sat, 1/2, 9:00 AM CST",
+    "startsAt": "2027-01-02T15:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879184",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Crystal Palace",
+    "home": "Brentford",
+    "kickoff": "Sat, 1/2, 9:00 AM CST",
+    "startsAt": "2027-01-02T15:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879181",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Coventry City",
+    "home": "Liverpool",
+    "kickoff": "Sat, 1/2, 9:00 AM CST",
+    "startsAt": "2027-01-02T15:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879179",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Fulham",
+    "home": "Nottingham Forest",
+    "kickoff": "Sat, 1/2, 9:00 AM CST",
+    "startsAt": "2027-01-02T15:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401879178",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Hull City",
+    "home": "Sunderland",
+    "kickoff": "Sat, 1/2, 9:00 AM CST",
+    "startsAt": "2027-01-02T15:00Z",
+    "completed": true,
+    "spread": {
+      "favorite": "home",
+      "line": null,
+      "odds": null
+    },
+    "moneyline": {
+      "home": null,
+      "away": null
+    },
+    "total": {
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
+    }
+  },
+  {
+    "id": "401878729",
+    "sport": "EPL",
+    "conf": "EPL",
+    "away": "Aston Villa",
+    "home": "AFC Bournemouth",
+    "kickoff": "Sat, 1/2, 11:30 AM CST",
+    "startsAt": "2027-01-02T17:30Z",
     "completed": false,
     "spread": {
       "favorite": "home",
       "line": 0.5,
-      "odds": -135
+      "odds": 115
     },
     "moneyline": {
-      "home": -125,
-      "away": 380,
-      "draw": 245
+      "home": 130,
+      "away": 190,
+      "draw": 275
     },
     "total": {
-      "line": 2.5,
-      "overOdds": 130,
-      "underOdds": -160
+      "line": 3.5,
+      "overOdds": 140,
+      "underOdds": -175
     }
   },
   {
@@ -1544,21 +1688,20 @@
     "home": "Cagliari",
     "kickoff": "Sat, 1/2, 5:30 AM CST",
     "startsAt": "2027-01-02T11:30Z",
-    "completed": false,
+    "completed": true,
     "spread": {
       "favorite": "home",
-      "line": 0.5,
-      "odds": 155
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": 160,
-      "away": 185,
-      "draw": 190
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 2.5,
-      "overOdds": 140,
-      "underOdds": -175
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
@@ -1569,21 +1712,20 @@
     "home": "Fiorentina",
     "kickoff": "Sat, 1/2, 8:00 AM CST",
     "startsAt": "2027-01-02T14:00Z",
-    "completed": false,
+    "completed": true,
     "spread": {
-      "favorite": "away",
-      "line": 0.5,
-      "odds": -105
+      "favorite": "home",
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": 220,
-      "away": 100,
-      "draw": 270
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 2.5,
-      "overOdds": -170,
-      "underOdds": 135
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
@@ -1594,21 +1736,20 @@
     "home": "Torino",
     "kickoff": "Sat, 1/2, 8:00 AM CST",
     "startsAt": "2027-01-02T14:00Z",
-    "completed": false,
+    "completed": true,
     "spread": {
       "favorite": "home",
-      "line": 0.5,
-      "odds": 115
+      "line": null,
+      "odds": null
     },
     "moneyline": {
-      "home": 120,
-      "away": 220,
-      "draw": 215
+      "home": null,
+      "away": null
     },
     "total": {
-      "line": 2.5,
-      "overOdds": 100,
-      "underOdds": -125
+      "line": null,
+      "overOdds": null,
+      "underOdds": null
     }
   },
   {
@@ -1623,17 +1764,17 @@
     "spread": {
       "favorite": "home",
       "line": 1.5,
-      "odds": -105
+      "odds": -120
     },
     "moneyline": {
-      "home": -230,
-      "away": 425,
-      "draw": 425
+      "home": -280,
+      "away": 550,
+      "draw": 450
     },
     "total": {
-      "line": 4.5,
-      "overOdds": 105,
-      "underOdds": -130
+      "line": 3.5,
+      "overOdds": -165,
+      "underOdds": 130
     }
   },
   {
@@ -1648,17 +1789,17 @@
     "spread": {
       "favorite": "away",
       "line": 0.5,
-      "odds": -135
+      "odds": -120
     },
     "moneyline": {
-      "home": 300,
-      "away": -125,
-      "draw": 265
+      "home": 285,
+      "away": -115,
+      "draw": 245
     },
     "total": {
       "line": 2.5,
-      "overOdds": -130,
-      "underOdds": 105
+      "overOdds": -120,
+      "underOdds": -105
     }
   },
   {
